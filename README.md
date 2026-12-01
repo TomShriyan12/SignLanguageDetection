@@ -56,7 +56,7 @@ SIGNLANGUAGE/
 
 ```bash
 # Clone the repository
-git clone https://github.com/surendhiran111/SignLanguageDetection.git
+git clone https://github.com/TomShriyan12/SignLanguageDetection.git
 cd SignLanguageDetection
 
 # Create virtual environment
